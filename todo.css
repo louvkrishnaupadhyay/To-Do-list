@@ -1,0 +1,76 @@
+body{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(120deg, #0e63ec, #f985fd);
+}
+#main{
+    width: 400px;
+    background-color: rgb(245, 192, 255);
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+    border-radius: 5%;
+}
+
+h2{
+    text-align: center;
+}
+#input-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin: 20px;
+}
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    border-radius: 30px;
+    padding: 10px;
+}
+button{
+    align-items: center;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    background-color: orangered;
+    padding: 16px 25px;
+    cursor: pointer;
+}
+ul li{
+    list-style: none;
+    font-size: 16px;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+ul li::before{
+    content: '';
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    background-image: url(square.png);
+    background-size: cover;
+    top: 12px;
+    left: 8px;
+}
+ul li.checked::before{
+    background-image: url(check.png);
+    background-size: cover;
+}
+ul li span{
+    right: 30px;
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+}
+ul li span:hover{
+    background: #edeef0;
+}
